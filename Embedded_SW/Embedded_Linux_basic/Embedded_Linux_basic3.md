@@ -244,3 +244,8 @@ fi
 ```
 
 `grep -q`는 일치한 줄을 화면에 출력하지 않는다. `if`는 명령의 종료 상태가 `0`이면 `then`을 실행한다. 실습 원본에는 `Linux`가 있으므로 `Linux를 찾음`이 출력된다.
+
+
+IF 명령; THEN 문장 ; FI
+FOR IN ; DO ; DONE
+WHILE 명령; DO 문장; DONE
